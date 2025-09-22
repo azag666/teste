@@ -251,8 +251,8 @@ const FlowBuilderPage = () => {
     const [edges, setEdges, onEdgesChange] = useEdgesState([]);
     const [flowName, setFlowName] = useState('Carregando...');
     const toast = useToast();
-    const onConnect = useCallback((params) => setEdges((eds) => addEdge(params, eds)), [setEdges]);
 
+    // Carrega o fluxo do backend
     useEffect(() => {
         const fetchFlow = async () => {
             try {
